@@ -1,0 +1,38 @@
+body {
+    background: linear-gradient(to right, #92fe9d, #00c9ff);
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    color: #333;
+}
+
+.container {
+    width: 400px;
+    margin: 60px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+input {
+    width: 90%;
+    margin: 8px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+button {
+    padding: 10px 20px;
+    background: #00c9ff;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.result {
+    margin-top: 20px;
+    font-size: 20px;
+}
